@@ -1,6 +1,5 @@
-# Uczenie glebokie i jego zastosowania - rozwiazania skryptow
+# Uczenie głębokie - rozwiązania laboratoriów
 
-Autor: Michal Jurecki, nr indeksu: [do uzupełnienia]. Prowadząca: dr inż. Natalia Piórkowska, WSB Merito, zima 2026/2027.
-Zawartosc: lab01_srodowisko_tensory_gradient.ipynb, lab02_perceptron_mlp.ipynb, lab03_keras_klasyfikacja_regresja.ipynb, lab04_cnn_transfer_learning.ipynb.
-Dalej: lab05_pytorch_tabelaryczne.ipynb, lab06_autoenkodery_redukcja_wymiarowosci.ipynb, lab07_vae_gan_modele_generatywne.ipynb.
-Notatniki sa wykonane (outputy zapisane). Mozna je uruchomic po kolei w Google Colab (GPU T4) albo lokalnie; requirements.txt wymienia biblioteki.
+Michał Jurecki, nr albumu 112958
+
+Rozwiązane notatniki z laboratoriów 1-7 (lab01 ... lab07). Uruchamiane w Google Colab albo lokalnie, potrzebne biblioteki są w requirements.txt.
